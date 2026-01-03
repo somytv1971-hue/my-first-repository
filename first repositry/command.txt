@@ -1,0 +1,7 @@
+
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/somytv1971-hue/my-first-repository.git
+git push -u origin main
